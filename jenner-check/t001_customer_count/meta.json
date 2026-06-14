@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "4107803064c6372c353e1a96f5d8de983584f443",
+  "source_commit": "a8b7aa3a76babdf26e647815e9ca32e9d0955f7b",
+  "tier": "mock_data",
+  "notes": "The repo's Customer_Count.sql counts rows in sakila.customer via PROC SQL (count(*) aliased as gender). The external Sakila database is substituted with a small inline-DATALINES customer dataset of the same shape; the query is preserved verbatim. Returns the row count."
+}
